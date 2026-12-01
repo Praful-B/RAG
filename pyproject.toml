@@ -7,7 +7,13 @@ authors = [
     { name = "praful", email = "baleraoprafulchandra2006@gmail.com" }
 ]
 requires-python = ">=3.11.13"
-dependencies = []
+dependencies = [
+    "fastapi[standard]>=0.165.0",
+    "langchain-text-splitters>=1.2.0",
+    "marker-pdf[full]>=2.2.1",
+    "python-multipart>=0.0.34",
+    "sentence-transformers>=6.3.0",
+]
 
 [project.scripts]
 rag = "rag:main"
@@ -15,3 +21,7 @@ rag = "rag:main"
 [build-system]
 requires = ["uv_build>=0.13.6,<0.14.0"]
 build-backend = "uv_build"
+
+[tool.uv.workspace]
+members = [
+]
