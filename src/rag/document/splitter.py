@@ -7,8 +7,8 @@ splitter = RecursiveCharacterTextSplitter(
     chunk_overlap = 250,
 )
 
-def chunk_text():
-    chunks = splitter.split_text(parse_pdf("file path"))
+def chunk_text(text):
+    chunks = splitter.split_text(text)
     return chunks    
 
 # size = 2000 # aproxes to 512 tokens -> eng 1 token = 4 chars
